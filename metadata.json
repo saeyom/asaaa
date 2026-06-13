@@ -1,0 +1,6 @@
+{
+  "name": "Lexicon Ledger",
+  "description": "Interactive educational platform detailing financial, managerial, and cost accounting with a live balance-sheet gravity simulator modeled after elegant SaaS designs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
